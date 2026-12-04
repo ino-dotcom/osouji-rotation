@@ -2,3 +2,10 @@
 .bottom-actions{display:flex;gap:8px}.daily-list li{padding:0}.daily-close{position:absolute;left:18px;top:18px;z-index:1}.daily .date{padding-left:52px}.location-choice{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:58px;padding:14px 16px;border:0;border-radius:14px;background:var(--bg);color:var(--ink);font-weight:900;text-align:left}.location-choice:hover{background:var(--green2)}.location-choice:focus-visible,.btn:focus-visible,.person:focus-visible{outline:3px solid var(--green);outline-offset:3px}.location-choice>span:last-child{flex-shrink:0;font-size:14px}.rain-btn:disabled{opacity:.5;cursor:not-allowed}@media(max-width:430px){.progress strong{font-size:15px}.bottom-actions .btn{padding:10px 13px}}
 .pager{position:sticky;top:10px;z-index:12;margin:0 0 14px;padding:8px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.94);box-shadow:0 8px 24px rgba(38,53,44,.08);backdrop-filter:blur(14px)}.daily-list .next-up{outline:2px solid var(--green);box-shadow:0 5px 16px rgba(51,116,84,.12)}.daily-list .next-up .location-choice{background:#eef7ed}.next-label{display:block;margin-bottom:2px;color:var(--green);font-size:11px;letter-spacing:.08em}.next-status{color:var(--green)}@media(max-width:780px){.pager{top:6px}.pager .btn span{display:inline}}@media(max-width:430px){.pager .btn{min-height:46px;padding:8px 12px}.pager-count{font-size:14px}}
 .title-line{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.title-date{color:var(--green);font-size:15px;font-weight:900;white-space:nowrap}@media(max-width:430px){.title-line{gap:6px 10px}.title-date{font-size:13px}}
+.person.working{background:#fff3d6;border:2px solid #e0a02a;color:#7a4f00;flex-wrap:wrap;gap:6px}
+.working-tag{font-size:13px;background:#e0a02a;color:#fff;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.work-hint{margin:-4px 0 10px;font-size:13px;color:#7a4f00;font-weight:700}
+.working-count{color:#b07a10}
+.daily-list .working-row .location-choice{background:#fff3d6}
+.daily-list .working-status{color:#9a6500}
+.status.working{background:#fff3d6;color:#9a6500}
