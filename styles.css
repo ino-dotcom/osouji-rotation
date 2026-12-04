@@ -9,3 +9,11 @@
 .daily-list .working-row .location-choice{background:#fff3d6}
 .daily-list .working-status{color:#9a6500}
 .status.working{background:#fff3d6;color:#9a6500}
+.working-board{margin:0 0 16px;padding:12px 14px;border:2px solid #e0a02a;border-radius:17px;background:#fff8e6}
+.working-board-title{margin:0 0 10px;font-weight:900;color:#7a4f00}
+.working-items{display:flex;flex-wrap:wrap;gap:8px}
+.working-item{display:grid;gap:2px;text-align:left;min-height:52px;padding:8px 14px;border:1px solid #e9c77a;border-radius:13px;background:#fff;color:#4d3500;font-size:15px}
+.working-item span{font-size:13px;color:#9a6500;font-weight:700}
+.working-item.current{background:#e0a02a;border-color:#e0a02a;color:#fff}
+.working-item.current span{color:#fff}
+.modal .working-board{margin-top:16px}
